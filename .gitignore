@@ -1,0 +1,15 @@
+# Only publish the reviewed pages and issue forms.
+*
+!/.gitignore
+!/README.md
+!/FACTS.md
+!/BRIEF.md
+!/LOG.md
+!/RESULTS.md
+!/CONTRIBUTING.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/config.yml
+!/.github/ISSUE_TEMPLATE/01-source.yml
+!/.github/ISSUE_TEMPLATE/02-contact.yml
+!/.github/ISSUE_TEMPLATE/03-result.yml

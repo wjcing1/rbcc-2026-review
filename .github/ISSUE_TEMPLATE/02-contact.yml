@@ -1,0 +1,59 @@
+name: 登记联系进展 · Contact
+description: 仅记录机构、问题和可公开的联系状态。
+title: '[联系] '
+body:
+- type: markdown
+  attributes:
+    value: '**完全公开 · Public**　请只填写可公开的非个人信息。不要提供个人姓名、编号、截图、原信、支付信息或私人链接。English is welcome. No identifying details or private material.'
+- type: dropdown
+  id: question
+  attributes:
+    label: 关联问题 · Topic
+    options:
+    - Q1 资格和名额 · Eligibility
+    - Q2 评审和纠正 · Selection
+    - Q3 营费和退款 · Fees
+    - Q4 个人复核 · Review
+    - 其他 · Other
+  validations:
+    required: true
+- type: input
+  id: office
+  attributes:
+    label: 机构或部门 · Office
+    placeholder: 请勿填写人名或个人邮箱
+  validations:
+    required: true
+- type: input
+  id: period
+  attributes:
+    label: 大致时间 · Month
+    placeholder: 仅在不会识别个人的情况下填写
+  validations:
+    required: false
+- type: dropdown
+  id: state
+  attributes:
+    label: 联系状态 · Status
+    options:
+    - 已发出 · Sent
+    - 已收件 · Acknowledged
+    - 已受理 · Accepted
+    - 已转办 · Referred
+    - 待核 · Unconfirmed
+  validations:
+    required: true
+- type: input
+  id: subject
+  attributes:
+    label: 主要问题和下一步 · Request and next step
+    placeholder: 只写可公开的概括，不填回执编号
+  validations:
+    required: true
+- type: checkboxes
+  id: public
+  attributes:
+    label: 公开范围 · Public posting
+    options:
+    - label: 我已检查标题和正文，确认内容可以公开，未包含可识别的个人资料。I have checked the title and body for private information.
+      required: true
