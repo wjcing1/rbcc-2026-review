@@ -12,7 +12,7 @@ body:
     options:
     - Q1 资格和名额 · Eligibility
     - Q2 评审和纠正 · Selection
-    - Q3 营费和退款 · Fees
+    - Q3 营费、服务与退款 · Fees and services
     - Q4 个人复核 · Review
     - 其他 · Other
   validations:
