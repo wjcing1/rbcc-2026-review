@@ -1,6 +1,6 @@
 # 2026 国际红鸟挑战营｜营员公开资料库
 
-**2026 International Red Bird Challenge Camp · HKUST(GZ)**
+**2026 International Red Bird Challenge Camp · HKUST(GZ)**　[Read in English](ENGLISH.md)
 
 这份资料库由营员独立整理，关注香港科技大学（广州）2026 国际红鸟挑战营的参评资格、推荐程序和营费。这里收录可公开核对的材料，记录哪些问题已经得到答复、哪些还需追问。内容不代表校方或全体营员。
 
